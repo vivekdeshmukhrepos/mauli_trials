@@ -1,0 +1,18 @@
+# Source/design files (not used by the site; web versions live in assets/)
+Logo/
+
+# Claude Code / editor tooling
+.claude/
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs, deps and temp files
+node_modules/
+*.log
+*.tmp
+*.bak

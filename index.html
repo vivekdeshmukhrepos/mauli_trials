@@ -1,0 +1,522 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mauli · माऊली — Aambat · God · Tikhat Chaat in Ravet</title>
+  <meta name="description" content="Mauli (माऊली) serves fresh, homestyle chaat in Ravet, Pimpri-Chinchwad — pani puri, bhel, dahi papdi, samosa chaat and aloo tikki. आंबट · गोड · तिखट." />
+  <meta name="theme-color" content="#D40000" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mauli · माऊली — आंबट · गोड · तिखट" />
+  <meta property="og:description" content="Street chaat with a mother's touch. Fresh every evening in Ravet." />
+  <meta property="og:image" content="assets/og-image.jpg" />
+
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Mukta:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ═══════════════ PRELOADER ═══════════════ -->
+<div id="preloader" aria-hidden="true">
+  <img src="assets/mauli-round.png" alt="" class="pre-logo" width="140" height="140" />
+  <div class="pre-tastes"><span>आंबट</span><span>गोड</span><span>तिखट</span></div>
+</div>
+
+<!-- ═══════════════ TOP BAR ═══════════════ -->
+<div class="topbar">
+  <div class="container topbar-inner">
+    <span class="topbar-status" id="openStatus"><i class="status-dot"></i><span>Fresh chaat every evening</span></span>
+    <span class="topbar-loc">Ravet Hi Street, Pimpri-Chinchwad</span>
+  </div>
+</div>
+
+<!-- ═══════════════ NAV ═══════════════ -->
+<header id="navbar">
+  <div class="container nav-inner">
+    <a href="#top" class="nav-logo" aria-label="Mauli home">
+      <img src="assets/mauli-logo.png" alt="Mauli — आंबट गोड तिखट" width="720" height="373" />
+    </a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="#story">Our Story</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#promise">Our Promise</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+    </nav>
+    <a href="#visit" class="btn btn-red btn-sm nav-cta">Find the Stall</a>
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <button class="mobile-close" id="mobileClose" aria-label="Close menu">&times;</button>
+  <img src="assets/mauli-round.png" alt="" class="mobile-logo" width="96" height="96" />
+  <a href="#story"   class="mob-link">Our Story</a>
+  <a href="#menu"    class="mob-link">Menu</a>
+  <a href="#promise" class="mob-link">Our Promise</a>
+  <a href="#gallery" class="mob-link">Gallery</a>
+  <a href="#visit"   class="mob-link">Visit Us</a>
+  <p class="mobile-tag">आंबट · गोड · तिखट</p>
+</div>
+
+<main id="top">
+
+<!-- ═══════════════ HERO ═══════════════ -->
+<section id="hero">
+  <div class="hero-pattern" aria-hidden="true"></div>
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="kicker deva"><span class="kicker-line"></span>आंबट · गोड · तिखट</p>
+      <h1 class="hero-title">Street chaat with a <span class="ink-red">mother's</span> touch.</h1>
+      <p class="hero-lead">
+        <strong>Mauli</strong> — <span class="deva">माऊली</span> — is how Maharashtra lovingly says <em>mother</em>.
+        Every plate we serve is made the way she would make it: fresh, generous and bursting with flavour.
+      </p>
+
+      <div class="taste-chips" role="group" aria-label="Browse the menu by taste">
+        <button class="taste-chip t-tangy" data-taste="tangy"><b class="deva">आंबट</b><span>Tangy</span></button>
+        <button class="taste-chip t-sweet" data-taste="sweet"><b class="deva">गोड</b><span>Sweet</span></button>
+        <button class="taste-chip t-spicy" data-taste="spicy"><b class="deva">तिखट</b><span>Spicy</span></button>
+      </div>
+
+      <div class="hero-ctas">
+        <a href="#menu" class="btn btn-red">See the Menu <span aria-hidden="true">→</span></a>
+        <a href="#visit" class="btn btn-ghost">Find Our Stall</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="plate">
+        <svg class="plate-ring-text" viewBox="0 0 300 300" aria-hidden="true">
+          <defs><path id="ringPath" d="M150,150 m-128,0 a128,128 0 1,1 256,0 a128,128 0 1,1 -256,0" /></defs>
+          <text><textPath href="#ringPath">FRESH EVERY EVENING ✦ RAVET ✦ PIMPRI-CHINCHWAD ✦ MADE WITH LOVE ✦ </textPath></text>
+        </svg>
+        <div class="plate-arc" aria-hidden="true"></div>
+        <img class="plate-img" src="assets/food/pani-puri.jpg" alt="A platter of multi-flavoured pani puri with flavoured waters" width="1000" height="1000" fetchpriority="high" />
+      </div>
+      <div class="sticker sticker-mascot" aria-hidden="true">
+        <img src="assets/food/samosa-mascot.jpg" alt="" width="475" height="487" />
+      </div>
+      <div class="sticker sticker-note">
+        <span class="deva">पाणीपुरी</span>
+        <small>Multi-flavour paani</small>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <ul class="hero-stats">
+      <li><b>500+</b><span>Happy customers</span></li>
+      <li><b>12+</b><span>Menu items</span></li>
+      <li><b>100%</b><span>Fresh daily</span></li>
+      <li><b class="deva">३</b><span>Tastes, one plate</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ═══════════════ MARQUEE ═══════════════ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marqueeTrack"></div>
+</div>
+<div class="awning" aria-hidden="true"></div>
+
+<!-- ═══════════════ STORY ═══════════════ -->
+<section id="story" class="section">
+  <div class="container story-grid">
+    <div class="story-visual reveal">
+      <div class="arch">
+        <img src="assets/food/kitchen.jpg" alt="Fresh spices, chutneys and puris being prepared" loading="lazy" width="1000" height="915" />
+      </div>
+      <img class="story-badge" src="assets/mauli-badge.png" alt="" width="900" height="591" loading="lazy" />
+    </div>
+
+    <div class="story-copy reveal">
+      <p class="kicker deva"><span class="kicker-line"></span>आमची गोष्ट · Our Story</p>
+      <h2 class="h2">Why we're called <span class="ink-red">Mauli</span></h2>
+      <p>In Marathi, <span class="deva">माऊली</span> is the warmest word there is — it means mother, and the love only a mother gives. That's the feeling we wanted in every plate.</p>
+      <p>So we took the bold, tangy, spicy magic of chaat and made it the way it's made at home. Every masala is ground fresh. Every puri is fried to order. Every chutney is a recipe passed down the family. No shortcuts — ever.</p>
+      <ul class="checks">
+        <li>Hygiene-first prep — gloves, covered containers, filtered water</li>
+        <li>Vegetables sourced fresh every single morning</li>
+        <li>Zero artificial flavours — only real, honest taste</li>
+        <li>Your spice, your way — from mild to properly <span class="deva">तिखट</span></li>
+      </ul>
+      <a href="#menu" class="btn btn-red">Explore the Menu <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ MENU ═══════════════ -->
+<section id="menu" class="section section-cream">
+  <div class="container">
+    <header class="section-head reveal">
+      <p class="kicker deva center"><span class="kicker-line"></span>आमचा मेनू · The Menu<span class="kicker-line"></span></p>
+      <h2 class="h2">Pick your <span class="ink-red">taste</span></h2>
+      <p class="section-sub">Every dish balances our three tastes differently. Choose the one you're craving.</p>
+    </header>
+
+    <div class="taste-filter reveal" role="tablist" aria-label="Filter dishes by taste">
+      <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All dishes</button>
+      <button class="filter-btn f-tangy" data-filter="tangy" role="tab" aria-selected="false"><span class="deva">आंबट</span> Tangy</button>
+      <button class="filter-btn f-sweet" data-filter="sweet" role="tab" aria-selected="false"><span class="deva">गोड</span> Sweet</button>
+      <button class="filter-btn f-spicy" data-filter="spicy" role="tab" aria-selected="false"><span class="deva">तिखट</span> Spicy</button>
+    </div>
+
+    <div class="menu-grid" id="menuGrid">
+
+      <article class="dish dish-featured reveal" data-tangy="3" data-sweet="1" data-spicy="3">
+        <div class="dish-img">
+          <img src="assets/food/pani-puri.jpg" alt="Signature multi-flavoured pani puri" loading="lazy" width="1000" height="1000" />
+          <span class="dish-flag">Fan favourite</span>
+        </div>
+        <div class="dish-body">
+          <p class="dish-deva deva">पाणीपुरी</p>
+          <h3 class="dish-name">Signature Pani Puri</h3>
+          <p class="dish-desc">Six crisp, hollow puris bursting with our legendary trio — jaljeera water, sweet tamarind and fiery green chutney — stuffed with spiced potato and sprouted moong. One bite and you'll forget everything else.</p>
+          <div class="meter" aria-label="Tangy 3 of 3, sweet 1 of 3, spicy 3 of 3"></div>
+        </div>
+      </article>
+
+      <article class="dish reveal" data-tangy="2" data-sweet="2" data-spicy="2">
+        <div class="dish-img">
+          <img src="assets/food/bhel.jpg" alt="Bhel puri topped with sev and pomegranate" loading="lazy" width="1200" height="571" />
+          <span class="dish-flag flag-green">Light &amp; fresh</span>
+        </div>
+        <div class="dish-body">
+          <p class="dish-deva deva">भेळ</p>
+          <h3 class="dish-name">Bhel Puri Blast</h3>
+          <p class="dish-desc">Puffed rice, sev, onion, tomato and raw mango tossed with three chutneys into a perfect tangy-sweet symphony. Light enough for two plates.</p>
+          <div class="meter" aria-label="Tangy 2 of 3, sweet 2 of 3, spicy 2 of 3"></div>
+        </div>
+      </article>
+
+      <article class="dish reveal" data-tangy="2" data-sweet="3" data-spicy="1">
+        <div class="dish-img">
+          <img src="assets/food/dahi-papdi.jpg" alt="Dahi papdi chaat in a white bowl" loading="lazy" width="1200" height="698" />
+          <span class="dish-flag flag-yellow">Bestseller</span>
+        </div>
+        <div class="dish-body">
+          <p class="dish-deva deva">दही पापडी चाट</p>
+          <h3 class="dish-name">Dahi Papdi Chaat</h3>
+          <p class="dish-desc">Crisp papdi loaded with chilled dahi, spiced chickpeas and a generous drizzle of imli and mint chutneys, finished with chaat masala and sev.</p>
+          <div class="meter" aria-label="Tangy 2 of 3, sweet 3 of 3, spicy 1 of 3"></div>
+        </div>
+      </article>
+
+      <article class="dish reveal" data-tangy="2" data-sweet="1" data-spicy="3">
+        <div class="dish-img">
+          <img src="assets/food/samosa-chaat.jpg" alt="Samosa chaat with chole, dahi and chutneys" loading="lazy" width="1200" height="561" />
+          <span class="dish-flag">Spicy pick</span>
+        </div>
+        <div class="dish-body">
+          <p class="dish-deva deva">समोसा चाट</p>
+          <h3 class="dish-name">Samosa Chaat</h3>
+          <p class="dish-desc">A golden samosa crushed over spiced chole, drowned in dahi and tamarind chutney, topped with pomegranate. Street food becomes art.</p>
+          <div class="meter" aria-label="Tangy 2 of 3, sweet 1 of 3, spicy 3 of 3"></div>
+        </div>
+      </article>
+
+      <article class="dish reveal" data-tangy="1" data-sweet="1" data-spicy="2">
+        <div class="dish-img">
+          <img src="assets/food/aloo-tikki.jpg" alt="Aloo tikki chaat on a clay plate" loading="lazy" width="1200" height="596" />
+          <span class="dish-flag flag-green">Classic</span>
+        </div>
+        <div class="dish-body">
+          <p class="dish-deva deva">आलू टिक्की</p>
+          <h3 class="dish-name">Aloo Tikki</h3>
+          <p class="dish-desc">Crisp outside, soft inside — potato patties seasoned with our signature masala and served with three house chutneys. The OG, done right.</p>
+          <div class="meter" aria-label="Tangy 1 of 3, sweet 1 of 3, spicy 2 of 3"></div>
+        </div>
+      </article>
+
+    </div>
+    <p class="menu-empty" id="menuEmpty" hidden>Nothing here yet — try another taste!</p>
+  </div>
+</section>
+
+<!-- ═══════════════ PROMISE ═══════════════ -->
+<section id="promise" class="section section-dark">
+  <div class="container">
+    <header class="section-head reveal">
+      <p class="kicker deva center light"><span class="kicker-line"></span>आमचं वचन · Our Promise<span class="kicker-line"></span></p>
+      <h2 class="h2">Six things Mauli <span class="ink-haldi">never</span> compromises on</h2>
+    </header>
+    <ol class="promise-grid">
+      <li class="promise reveal"><span class="num deva">१</span><h3>Spotlessly clean</h3><p>Our station is cleaned before every service. Gloves, covered containers, filtered water — always.</p></li>
+      <li class="promise reveal"><span class="num deva">२</span><h3>Farm to plate</h3><p>Vegetables bought fresh every morning. Nothing frozen, nothing left over. If it isn't fresh, it isn't served.</p></li>
+      <li class="promise reveal"><span class="num deva">३</span><h3>Made with love</h3><p>Recipes perfected over years in our own kitchen. Every chutney and filling is personal — and you can taste it.</p></li>
+      <li class="promise reveal"><span class="num deva">४</span><h3>Your spice, your way</h3><p>Mild, medium, hot or extra <span class="deva">तिखट</span>. We never assume — we always ask.</p></li>
+      <li class="promise reveal"><span class="num deva">५</span><h3>Quick service</h3><p>Hungry people shouldn't wait. We prep smart, so your plate is in your hands within minutes.</p></li>
+      <li class="promise reveal"><span class="num deva">६</span><h3>Pocket friendly</h3><p>Premium ingredients, humble prices. Great food should be for everyone — always.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ═══════════════ GALLERY ═══════════════ -->
+<section id="gallery" class="section">
+  <div class="container">
+    <header class="section-head reveal">
+      <p class="kicker deva center"><span class="kicker-line"></span>स्वयंपाकघरातून · From the Kitchen<span class="kicker-line"></span></p>
+      <h2 class="h2">Fresh off the <span class="ink-red">tawa</span></h2>
+    </header>
+    <div class="gallery reveal">
+      <figure class="g g-tall"><img src="assets/food/pani-puri.jpg" alt="Multi-flavoured pani puri platter" loading="lazy" /></figure>
+      <figure class="g g-wide"><img src="assets/food/puri-mascot.jpg" alt="A cheerful puri at a street stall" loading="lazy" /></figure>
+      <figure class="g"><img src="assets/food/bhel.jpg" alt="Bhel puri" loading="lazy" /></figure>
+      <figure class="g"><img src="assets/food/samosa-chaat.jpg" alt="Samosa chaat" loading="lazy" /></figure>
+      <figure class="g g-wide"><img src="assets/food/aloo-tikki.jpg" alt="Aloo tikki chaat" loading="lazy" /></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ CTA ═══════════════ -->
+<section id="cta">
+  <div class="cta-scallop" aria-hidden="true"></div>
+  <div class="container cta-inner reveal">
+    <p class="cta-deva deva">भूक लागली?</p>
+    <h2 class="cta-title">Hungry yet? Come say hello.</h2>
+    <p class="cta-sub">Taste the difference that love and freshness make — <span class="deva">नक्की या!</span></p>
+    <div class="cta-btns">
+      <a href="#menu" class="btn btn-haldi">Browse the Menu</a>
+      <a href="https://www.google.com/maps/dir/?api=1&amp;destination=18.6464404,73.7564486" target="_blank" rel="noopener" class="btn btn-ghost-light">Get Directions <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ VISIT ═══════════════ -->
+<section id="visit" class="section section-cream">
+  <div class="container visit-grid">
+    <div class="visit-copy reveal">
+      <p class="kicker deva"><span class="kicker-line"></span>भेट द्या · Visit Us</p>
+      <h2 class="h2">Follow the <span class="ink-red">aroma</span></h2>
+      <p class="visit-lead">You'll smell fresh chaat before you see us. Look for the happy crowd — that's Mauli.</p>
+
+      <div class="info-cards">
+        <div class="info-card">
+          <span class="info-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          </span>
+          <div>
+            <h3>Location</h3>
+            <p>Ravet Hi Street, opposite Yashada Windsong,<br />Ravet, Pimpri-Chinchwad, Maharashtra 412101</p>
+          </div>
+        </div>
+        <div class="info-card">
+          <span class="info-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          </span>
+          <div>
+            <h3>Serving hours</h3>
+            <p>Mon – Fri · 3:30 PM – 10:30 PM<br />Sat – Sun · 3:00 PM – 11:00 PM</p>
+          </div>
+        </div>
+        <div class="info-card">
+          <span class="info-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          </span>
+          <div>
+            <h3>Follow us</h3>
+            <p>Tag us in your food pics —<br /><a class="link" href="https://www.instagram.com/flavoured_bites" target="_blank" rel="noopener">See us on Instagram ↗</a></p>
+          </div>
+        </div>
+      </div>
+      <a href="https://www.google.com/maps/dir/?api=1&amp;destination=18.6464404,73.7564486" target="_blank" rel="noopener" class="btn btn-red">Get Directions <span aria-hidden="true">↗</span></a>
+    </div>
+
+    <div class="map-frame reveal">
+      <iframe
+        title="Map showing Mauli's stall on Ravet Hi Street"
+        src="https://maps.google.com/maps?q=18.6464404,73.7564486&amp;z=16&amp;output=embed"
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <div class="map-tag">
+        <img src="assets/mauli-round.png" alt="" width="56" height="56" />
+        <div><b>Mauli</b><span>Your local chaat corner</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <img src="assets/mauli-round.png" alt="Mauli" width="96" height="96" />
+      <p>Street chaat made with the soul of home cooking. Fresh ingredients, family recipes and a whole lot of love — every single evening.</p>
+      <p class="footer-tag deva">आंबट · गोड · तिखट</p>
+    </div>
+    <div class="footer-col">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="#story">Our Story</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#promise">Our Promise</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Favourites</h4>
+      <ul>
+        <li><a href="#menu">Pani Puri</a></li>
+        <li><a href="#menu">Bhel Puri</a></li>
+        <li><a href="#menu">Dahi Papdi Chaat</a></li>
+        <li><a href="#menu">Samosa Chaat</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Hours</h4>
+      <ul>
+        <li>Mon – Fri · 3:30 – 10:30 PM</li>
+        <li>Sat – Sun · 3:00 – 11:00 PM</li>
+        <li><a href="#visit">Find the stall →</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© <span id="year">2026</span> Mauli · <span class="deva">माऊली</span>. Made with love and a pinch of masala.</p>
+    <p>Ravet, Pimpri-Chinchwad</p>
+  </div>
+</footer>
+
+<button id="back-top" aria-label="Back to top">↑</button>
+
+<script>
+(function () {
+  'use strict';
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ── Preloader ── */
+  var pre = document.getElementById('preloader');
+  function hidePre() { pre.classList.add('hide'); }
+  if (reduceMotion) hidePre();
+  else {
+    window.addEventListener('load', function () { setTimeout(hidePre, 500); });
+    setTimeout(hidePre, 2500); // safety net
+  }
+
+  /* ── Marquee ── */
+  var items = [
+    ['आंबट', 'Tangy'], ['गोड', 'Sweet'], ['तिखट', 'Spicy'],
+    ['पाणीपुरी', 'Pani Puri'], ['भेळ', 'Bhel'], ['दही पापडी', 'Dahi Papdi'],
+    ['समोसा चाट', 'Samosa Chaat'], ['आलू टिक्की', 'Aloo Tikki']
+  ];
+  var mHtml = '';
+  for (var r = 0; r < 2; r++) {
+    items.forEach(function (it) {
+      mHtml += '<span class="m-item"><b class="deva">' + it[0] + '</b> ' + it[1] + '<i>✦</i></span>';
+    });
+  }
+  document.getElementById('marqueeTrack').innerHTML = mHtml;
+
+  /* ── Taste meters ── */
+  var tastes = [['tangy', 'आंबट'], ['sweet', 'गोड'], ['spicy', 'तिखट']];
+  document.querySelectorAll('.dish').forEach(function (dish) {
+    var meter = dish.querySelector('.meter');
+    var html = '';
+    tastes.forEach(function (t) {
+      var lvl = +dish.dataset[t[0]] || 0, pips = '';
+      for (var i = 1; i <= 3; i++) pips += '<i class="' + (i <= lvl ? 'on' : '') + '"></i>';
+      html += '<div class="m-row m-' + t[0] + '" aria-hidden="true"><span class="deva">' + t[1] + '</span><span class="pips">' + pips + '</span></div>';
+    });
+    meter.innerHTML = html;
+  });
+
+  /* ── Menu filter ── */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var dishes = document.querySelectorAll('.dish');
+  var empty = document.getElementById('menuEmpty');
+  function applyFilter(f) {
+    var shown = 0;
+    filterBtns.forEach(function (b) {
+      var on = b.dataset.filter === f;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-selected', on);
+    });
+    dishes.forEach(function (d) {
+      var show = f === 'all' || (+d.dataset[f] >= 2);
+      d.classList.toggle('is-hidden', !show);
+      if (show) shown++;
+    });
+    document.getElementById('menuGrid').classList.toggle('filtered', f !== 'all');
+    empty.hidden = shown > 0;
+  }
+  filterBtns.forEach(function (b) { b.addEventListener('click', function () { applyFilter(b.dataset.filter); }); });
+  document.querySelectorAll('.taste-chip').forEach(function (c) {
+    c.addEventListener('click', function () {
+      applyFilter(c.dataset.taste);
+      document.getElementById('menu').scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth' });
+    });
+  });
+
+  /* ── Sticky nav + back to top ── */
+  var nav = document.getElementById('navbar'), back = document.getElementById('back-top');
+  function onScroll() {
+    var y = window.scrollY;
+    nav.classList.toggle('scrolled', y > 40);
+    back.classList.toggle('visible', y > 600);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  back.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' }); });
+
+  /* ── Mobile menu ── */
+  var mm = document.getElementById('mobileMenu'), ham = document.getElementById('hamburger');
+  function setMenu(open) {
+    mm.classList.toggle('open', open);
+    mm.setAttribute('aria-hidden', !open);
+    ham.setAttribute('aria-expanded', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+  }
+  ham.addEventListener('click', function () { setMenu(true); });
+  document.getElementById('mobileClose').addEventListener('click', function () { setMenu(false); });
+  mm.querySelectorAll('.mob-link').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
+
+  /* ── Scroll reveal ── */
+  var revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !reduceMotion) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('visible'); io.unobserve(en.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    revealEls.forEach(function (el) { io.observe(el); });
+  } else {
+    revealEls.forEach(function (el) { el.classList.add('visible'); });
+  }
+
+  /* ── Open / closed status (India time) ── */
+  try {
+    var parts = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Kolkata', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(new Date());
+    var get = function (t) { return (parts.find(function (p) { return p.type === t; }) || {}).value; };
+    var day = get('weekday'), mins = (+get('hour') % 24) * 60 + (+get('minute'));
+    var weekend = day === 'Sat' || day === 'Sun';
+    var open = weekend ? 15 * 60 : 15 * 60 + 30, close = weekend ? 23 * 60 : 22 * 60 + 30;
+    var fmt = function (m) { var h = Math.floor(m / 60), mm2 = m % 60; return ((h + 11) % 12 + 1) + (mm2 ? ':' + String(mm2).padStart(2, '0') : '') + ' PM'; };
+    var st = document.getElementById('openStatus');
+    if (mins >= open && mins < close) {
+      st.classList.add('is-open');
+      st.lastElementChild.textContent = 'Open now · serving till ' + fmt(close);
+    } else {
+      st.classList.add('is-closed');
+      st.lastElementChild.textContent = mins < open ? 'Opens today at ' + fmt(open) : 'Closed now · see you tomorrow evening';
+    }
+  } catch (e) { /* keep default text */ }
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
