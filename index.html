@@ -9,7 +9,7 @@
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Mauli · माऊली — आंबट · गोड · तिखट" />
-  <meta property="og:description" content="Street chaat with a mother's touch. Fresh every evening in Ravet." />
+  <meta property="og:description" content="Street chaat with a mother's touch. Fresh every morning and evening in Ravet." />
   <meta property="og:image" content="assets/og-image.jpg" />
 
   <link rel="icon" type="image/png" href="assets/favicon.png" />
@@ -31,8 +31,8 @@
 <!-- ═══════════════ TOP BAR ═══════════════ -->
 <div class="topbar">
   <div class="container topbar-inner">
-    <span class="topbar-status" id="openStatus"><i class="status-dot"></i><span>Fresh chaat every evening</span></span>
-    <span class="topbar-loc">Ravet Hi Street, Pimpri-Chinchwad</span>
+    <span class="topbar-status" id="openStatus"><i class="status-dot"></i><span>Fresh chaat every morning &amp; evening</span></span>
+    <span class="topbar-loc">Ravet High Street, Pimpri-Chinchwad</span>
   </div>
 </div>
 
@@ -100,7 +100,7 @@
       <div class="plate">
         <svg class="plate-ring-text" viewBox="0 0 300 300" aria-hidden="true">
           <defs><path id="ringPath" d="M150,150 m-128,0 a128,128 0 1,1 256,0 a128,128 0 1,1 -256,0" /></defs>
-          <text><textPath href="#ringPath">FRESH EVERY EVENING ✦ RAVET ✦ PIMPRI-CHINCHWAD ✦ MADE WITH LOVE ✦ </textPath></text>
+          <text><textPath href="#ringPath">FRESH MORNING &amp; EVENING ✦ RAVET ✦ PIMPRI-CHINCHWAD ✦ MADE WITH LOVE ✦ </textPath></text>
         </svg>
         <div class="plate-arc" aria-hidden="true"></div>
         <img class="plate-img" src="assets/food/pani-puri.jpg" alt="A platter of multi-flavoured pani puri with flavoured waters" width="1000" height="1000" fetchpriority="high" />
@@ -309,7 +309,7 @@
           </span>
           <div>
             <h3>Location</h3>
-            <p>Ravet Hi Street, opposite Yashada Windsong,<br />Ravet, Pimpri-Chinchwad, Maharashtra 412101</p>
+            <p>Ground Floor, Ravet High Street, SB Patil College Road,<br />opposite Yashada Windsong, Ravet, Pimpri-Chinchwad, Maharashtra 412101</p>
           </div>
         </div>
         <div class="info-card">
@@ -318,7 +318,7 @@
           </span>
           <div>
             <h3>Serving hours</h3>
-            <p>Mon – Fri · 3:30 PM – 10:30 PM<br />Sat – Sun · 3:00 PM – 11:00 PM</p>
+            <p>Morning · 7:00 AM – 11:00 AM<br />Evening · 4:00 PM – 10:30 PM</p>
           </div>
         </div>
         <div class="info-card">
@@ -327,7 +327,7 @@
           </span>
           <div>
             <h3>Follow us</h3>
-            <p>Tag us in your food pics —<br /><a class="link" href="https://www.instagram.com/flavoured_bites" target="_blank" rel="noopener">See us on Instagram ↗</a></p>
+            <p>Tag us in your food pics —<br /><a class="link" href="https://www.instagram.com/mauli_snacks_chaat" target="_blank" rel="noopener">See us on Instagram ↗</a></p>
           </div>
         </div>
       </div>
@@ -336,7 +336,7 @@
 
     <div class="map-frame reveal">
       <iframe
-        title="Map showing Mauli's stall on Ravet Hi Street"
+        title="Map showing Mauli's stall on Ravet High Street"
         src="https://maps.google.com/maps?q=18.6464404,73.7564486&amp;z=16&amp;output=embed"
         loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
       <div class="map-tag">
@@ -354,7 +354,7 @@
   <div class="container footer-grid">
     <div class="footer-brand">
       <img src="assets/mauli-round.png" alt="Mauli" width="96" height="96" />
-      <p>Street chaat made with the soul of home cooking. Fresh ingredients, family recipes and a whole lot of love — every single evening.</p>
+      <p>Street chaat made with the soul of home cooking. Fresh ingredients, family recipes and a whole lot of love — every morning and evening.</p>
       <p class="footer-tag deva">आंबट · गोड · तिखट</p>
     </div>
     <div class="footer-col">
@@ -378,8 +378,8 @@
     <div class="footer-col">
       <h4>Hours</h4>
       <ul>
-        <li>Mon – Fri · 3:30 – 10:30 PM</li>
-        <li>Sat – Sun · 3:00 – 11:00 PM</li>
+        <li>Morning · 7:00 – 11:00 AM</li>
+        <li>Evening · 4:00 – 10:30 PM</li>
         <li><a href="#visit">Find the stall →</a></li>
       </ul>
     </div>
@@ -499,19 +499,19 @@
 
   /* ── Open / closed status (India time) ── */
   try {
-    var parts = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Kolkata', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(new Date());
+    var parts = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Kolkata', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(new Date());
     var get = function (t) { return (parts.find(function (p) { return p.type === t; }) || {}).value; };
-    var day = get('weekday'), mins = (+get('hour') % 24) * 60 + (+get('minute'));
-    var weekend = day === 'Sat' || day === 'Sun';
-    var open = weekend ? 15 * 60 : 15 * 60 + 30, close = weekend ? 23 * 60 : 22 * 60 + 30;
-    var fmt = function (m) { var h = Math.floor(m / 60), mm2 = m % 60; return ((h + 11) % 12 + 1) + (mm2 ? ':' + String(mm2).padStart(2, '0') : '') + ' PM'; };
+    var mins = (+get('hour') % 24) * 60 + (+get('minute'));
+    var sessions = [[7 * 60, 11 * 60], [16 * 60, 22 * 60 + 30]]; // 7–11 AM, 4–10:30 PM, every day
+    var fmt = function (m) { var h = Math.floor(m / 60), mm2 = m % 60; return ((h + 11) % 12 + 1) + (mm2 ? ':' + String(mm2).padStart(2, '0') : '') + (h < 12 ? ' AM' : ' PM'); };
     var st = document.getElementById('openStatus');
-    if (mins >= open && mins < close) {
+    var next = sessions.find(function (s) { return mins < s[1]; }); // current or upcoming session today
+    if (next && mins >= next[0]) {
       st.classList.add('is-open');
-      st.lastElementChild.textContent = 'Open now · serving till ' + fmt(close);
+      st.lastElementChild.textContent = 'Open now · serving till ' + fmt(next[1]);
     } else {
       st.classList.add('is-closed');
-      st.lastElementChild.textContent = mins < open ? 'Opens today at ' + fmt(open) : 'Closed now · see you tomorrow evening';
+      st.lastElementChild.textContent = next ? 'Opens today at ' + fmt(next[0]) : 'Closed now · opens tomorrow at ' + fmt(sessions[0][0]);
     }
   } catch (e) { /* keep default text */ }
 
