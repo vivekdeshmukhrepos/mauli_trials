@@ -399,6 +399,14 @@ ul, ol { list-style: none; }
 .dish-featured .dish-img img { width: 100%; height: 100%; }
 .menu-grid.filtered .dish-featured .dish-body { padding: 22px 24px 24px; }
 .menu-grid.filtered .dish-featured .dish-name { font-size: 1.5rem; }
+/* Last dish fills the 3-column row on desktop */
+@media (min-width: 1025px) {
+  .menu-grid:not(.filtered) .dish-wide { grid-column: span 2; flex-direction: row; }
+  .menu-grid:not(.filtered) .dish-wide .dish-img { flex: 0 0 48%; aspect-ratio: auto; }
+  .menu-grid:not(.filtered) .dish-wide .dish-img img { position: absolute; inset: 0; }
+  .menu-grid:not(.filtered) .dish-wide .dish-body { justify-content: center; }
+  .menu-grid:not(.filtered) .dish-wide .meter { margin-top: 0; }
+}
 .menu-empty { text-align: center; color: var(--ink-soft); margin-top: 24px; }
 
 /* ─── PROMISE ───────────────────────────────────────────── */

@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Mauli · माऊली — Aambat · God · Tikhat Chaat in Ravet</title>
-  <meta name="description" content="Mauli (माऊली) serves fresh, homestyle chaat in Ravet, Pimpri-Chinchwad — pani puri, bhel, dahi papdi, samosa chaat and aloo tikki. आंबट · गोड · तिखट." />
+  <meta name="description" content="Mauli (माऊली) serves fresh, homestyle chaat in Ravet, Pimpri-Chinchwad — pani puri, bhel, dahi papdi, samosa chaat, aloo tikki, tari poha and rassa vada. आंबट · गोड · तिखट." />
   <meta name="theme-color" content="#D40000" />
 
   <meta property="og:type" content="website" />
@@ -240,6 +240,32 @@
         </div>
       </article>
 
+      <article class="dish reveal" data-tangy="1" data-sweet="1" data-spicy="3">
+        <div class="dish-img">
+          <img src="assets/food/tari-poha.jpg" alt="Tari poha in spicy gravy, topped with sev, onion and coriander" loading="lazy" width="1200" height="800" />
+          <span class="dish-flag flag-yellow">New</span>
+        </div>
+        <div class="dish-body">
+          <p class="dish-deva deva">तरी पोहा</p>
+          <h3 class="dish-name">Tari Poha</h3>
+          <p class="dish-desc">Soft, fluffy poha with a ladle of hot, spicy tari poured over the top. A Maharashtrian favourite with a proper kick.</p>
+          <div class="meter" aria-label="Tangy 1 of 3, sweet 1 of 3, spicy 3 of 3"></div>
+        </div>
+      </article>
+
+      <article class="dish dish-wide reveal" data-tangy="1" data-sweet="0" data-spicy="3">
+        <div class="dish-img">
+          <img src="assets/food/rassa-vada.jpg" alt="Rassa vada in spicy red gravy, topped with sev, onion and coriander" loading="lazy" width="1200" height="800" />
+          <span class="dish-flag flag-yellow">New</span>
+        </div>
+        <div class="dish-body">
+          <p class="dish-deva deva">रस्सा वडा</p>
+          <h3 class="dish-name">Rassa Vada</h3>
+          <p class="dish-desc">Golden batata vada dunked in a steaming, spicy rassa that soaks into every bite. Comfort food for anyone who likes it properly <span class="deva">तिखट</span>.</p>
+          <div class="meter" aria-label="Tangy 1 of 3, sweet 0 of 3, spicy 3 of 3"></div>
+        </div>
+      </article>
+
     </div>
     <p class="menu-empty" id="menuEmpty" hidden>Nothing here yet — try another taste!</p>
   </div>
@@ -373,6 +399,8 @@
         <li><a href="#menu">Bhel Puri</a></li>
         <li><a href="#menu">Dahi Papdi Chaat</a></li>
         <li><a href="#menu">Samosa Chaat</a></li>
+        <li><a href="#menu">Tari Poha</a></li>
+        <li><a href="#menu">Rassa Vada</a></li>
       </ul>
     </div>
     <div class="footer-col">
@@ -410,7 +438,8 @@
   var items = [
     ['आंबट', 'Tangy'], ['गोड', 'Sweet'], ['तिखट', 'Spicy'],
     ['पाणीपुरी', 'Pani Puri'], ['भेळ', 'Bhel'], ['दही पापडी', 'Dahi Papdi'],
-    ['समोसा चाट', 'Samosa Chaat'], ['आलू टिक्की', 'Aloo Tikki']
+    ['समोसा चाट', 'Samosa Chaat'], ['आलू टिक्की', 'Aloo Tikki'],
+    ['तरी पोहा', 'Tari Poha'], ['रस्सा वडा', 'Rassa Vada']
   ];
   var mHtml = '';
   for (var r = 0; r < 2; r++) {
